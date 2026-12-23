@@ -33,7 +33,7 @@ Simpan foto WebP di `public/images`, lalu isi `foto: "/images/nama-foto.webp"` p
 
 Pesanan dari `/booking` disimpan di database dan bisa dilihat di `/admin`.
 
-1. Salin `.env.example` menjadi `.env.local`, lalu isi `ADMIN_PASSWORD` (paling sedikit 10 karakter).
+1. Salin `.env.example` menjadi `.env.local`, lalu isi `ADMIN_PASSWORD` (paling sedikit 8 karakter).
 2. Jalankan ulang website, buka http://localhost:3000/admin, lalu masuk.
 
 Di komputer sendiri data tersimpan di `data/sukawa.db`. Berkas ini berisi data pribadi pengunjung dan tidak ikut ke GitHub.

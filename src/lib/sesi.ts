@@ -10,7 +10,7 @@ const jendela = 15 * 60 * 1000;
 const batasGagal = 8;
 
 /** Kata sandi yang terlalu pendek dianggap belum diatur, supaya halaman admin tetap tertutup. */
-const sandi = () => { const s = process.env.ADMIN_PASSWORD ?? ""; return s.length >= 10 ? s : null; };
+const sandi = () => { const s = process.env.ADMIN_PASSWORD ?? ""; return s.length >= 8 ? s : null; };
 export const sandiSiap = () => !!sandi();
 
 const ringkas = (v: string) => createHash("sha256").update(v).digest();
