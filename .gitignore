@@ -4,5 +4,6 @@ out
 .env*
 !.env.example
 .vercel
+/data
 *.tsbuildinfo
 next-env.d.ts

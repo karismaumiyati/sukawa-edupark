@@ -2,5 +2,5 @@ import type { MetadataRoute } from "next";
 import { urlSitus } from "@/lib/situs";
 
 export default function robots(): MetadataRoute.Robots {
-  return { rules: { userAgent: "*", allow: "/" }, sitemap: `${urlSitus}/sitemap.xml` };
+  return { rules: { userAgent: "*", allow: "/", disallow: "/admin" }, sitemap: `${urlSitus}/sitemap.xml` };
 }

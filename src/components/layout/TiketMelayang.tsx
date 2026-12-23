@@ -5,7 +5,8 @@ import { Ikon } from "@/components/ilustrasi/Ikon";
 
 /** Desktop lebar: tiket tegak di tepi kanan, di luar lebar konten. HP dan tablet: tombol di bawah layar. */
 export function TiketMelayang() {
-  if (usePathname() === "/booking") return null;
+  const path = usePathname();
+  if (path === "/booking" || path.startsWith("/tiket/")) return null;
   return (
     <>
       <nav aria-label="Pesan tiket cepat" className="hidden tiket:block"><Link href="/booking" className="tanpa-cetak fixed right-0 bottom-8 z-30 hidden w-13 flex-col items-center gap-2 rounded-l-3xl border-2 border-r-0 border-putih bg-biru py-5 font-extrabold text-putih hover:bg-biru-gelap tiket:flex">

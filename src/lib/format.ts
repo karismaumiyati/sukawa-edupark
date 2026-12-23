@@ -8,7 +8,5 @@ export function tanggalPanjang(iso: string) {
   return `${h} ${bulan[b - 1]} ${t}`;
 }
 
-export function hariIni() {
-  const t = new Date();
-  return `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, "0")}-${String(t.getDate()).padStart(2, "0")}`;
-}
+/** Tanggal hari ini di Magelang (WIB), di mana pun server atau perangkatnya. */
+export const hariIni = () => new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Jakarta" });
