@@ -12,7 +12,7 @@ const siklus = ["Peternak menyiapkan hijauan sebagai pakan kambing.", "Kotoran t
 export default function Halaman() {
   return (
     <>
-      <KepalaHalaman slogan="Kandang dan kebun, satu tim" judul="Konservasi & Edukasi" teks="Kambing makan hijauan dari kebun. Kotorannya diolah menjadi pupuk untuk menumbuhkan hijauan berikutnya. Di sini anak belajar melihat hubungan keduanya." gambar="kebun" alt="Ilustrasi kebun hijauan pakan kambing" />
+      <KepalaHalaman slogan="Kandang dan kebun, satu tim" judul="Konservasi & Edukasi" teks="Kambing makan hijauan dari kebun. Kotorannya diolah menjadi pupuk untuk menumbuhkan hijauan berikutnya. Di sini anak belajar melihat hubungan keduanya." gambar="kebun" foto="kebun-hijauan" alt="Ilustrasi kebun hijauan pakan kambing" />
       <section className="wadah py-10">
         <h2>Dari kebun, ke kandang, lalu kembali</h2>
         <ol className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">{siklus.map((t, i) => <li key={t} className={`rounded-[2rem] p-6 ${i % 2 ? "bg-pink" : "bg-biru-pucat"}`}><span className="font-judul text-4xl leading-none font-extrabold">{i + 1}</span><p className="mt-2">{t}</p></li>)}</ol>

@@ -13,7 +13,7 @@ export const metadata = buatMeta("Kontak dan Lokasi", "Alamat Sukawa Edupark di 
 export default function Halaman() {
   return (
     <>
-      <KepalaHalaman slogan="Sapa kami dulu, yuk" judul="Kontak" teks="Ada pertanyaan tentang kunjungan, kegiatan sekolah, atau kerja sama belajar? Tulis pesan atau cek lokasinya di sini." gambar="gerbang" alt="Ilustrasi gerbang Sukawa di lereng Gunung Sumbing" />
+      <KepalaHalaman slogan="Sapa kami dulu, yuk" judul="Kontak" teks="Ada pertanyaan tentang kunjungan, kegiatan sekolah, atau kerja sama belajar? Tulis pesan atau cek lokasinya di sini." gambar="gerbang" foto="jalan-masuk" alt="Ilustrasi gerbang Sukawa di lereng Gunung Sumbing" />
       <section className="wadah grid gap-12 py-10 lg:grid-cols-2 lg:gap-16">
         <FormKontak />
         <div className="flex flex-col gap-6">

@@ -1,3 +1,4 @@
+import { semuaIlustrasiAI } from "@/data/foto";
 import Link from "next/link";
 import { kontak } from "@/data/kontak";
 import { Logo, Rumput } from "@/components/ilustrasi/Hiasan";
@@ -20,7 +21,7 @@ export function Footer({ menu }: { menu: Butir[] }) {
           </dl>
           <nav aria-label="Tautan halaman"><ul className="grid grid-cols-2 gap-x-6">{tautan.map((t) => <li key={t.href}><Link href={t.href} className="block py-2.5 hover:underline">{t.teks}</Link></li>)}</ul></nav>
         </div>
-        <p className="wadah pb-8 text-base">© 2026 Sukawa Edupark</p>
+        <p className="wadah pb-8 text-base">© 2026 Sukawa Edupark{semuaIlustrasiAI && ". Gambar di website ini ilustrasi AI, bukan foto Sukawa."}</p>
       </div>
     </footer>
   );

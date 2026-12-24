@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Hero } from "@/components/beranda/Hero";
 import { KartuArtikel } from "@/components/berita/KartuArtikel";
-import { Gambar, type JenisGambar } from "@/components/ilustrasi/Gambar";
+import { Gambar } from "@/components/ilustrasi/Gambar";
 import { Bercak, Bukit, Rumput } from "@/components/ilustrasi/Hiasan";
 import { BarisInfo } from "@/components/ui/BarisInfo";
 import { KartuSatwa } from "@/components/satwa/KartuSatwa";
@@ -11,6 +11,7 @@ import { ataumenunggu, Contoh } from "@/components/ui/Contoh";
 import { JsonLd } from "@/components/ui/DaftarTanya";
 import { PetaGoogle } from "@/components/ui/PetaGoogle";
 import { artikel } from "@/data/artikel";
+import type { NamaFoto } from "@/data/foto";
 import { harga } from "@/data/harga";
 import { kegiatan } from "@/data/kegiatan";
 import { kontak } from "@/data/kontak";
@@ -24,7 +25,7 @@ const deskripsi = "Ajak keluarga dan murid mengenal kambing etawa, belajar tenta
 const judul = "Sukawa Edupark – Wisata Edukasi Kambing Etawa di Magelang";
 export const metadata: Metadata = { ...buatMeta(judul, deskripsi, "/"), title: { absolute: judul } };
 
-const galeri: JenisGambar[] = ["gerbang", "keluarga", "eskrim", "perah", "kebun", "belajar"];
+const galeri: NamaFoto[] = ["pejantan-di-lereng", "bermain", "mencicipi-es-krim", "mata-etawa", "anak-beristirahat", "membawa-pakan"];
 
 export default function Beranda() {
   return (
@@ -33,9 +34,9 @@ export default function Beranda() {
       <section className="py-16 md:py-22">
         <div className="wadah grid items-center gap-10 md:grid-cols-2 md:gap-16">
           <div className="relative mx-auto aspect-square w-full max-w-[480px]">
-            <Gambar jenis="gerbang" alt="Ilustrasi gerbang Sukawa di lereng Gunung Sumbing" className="organik-1 absolute top-0 left-0 size-[64%]" />
-            <Gambar jenis="eskrim" alt="Ilustrasi es krim susu kambing" className="organik-2 absolute top-[16%] right-0 size-[42%] border-[6px] border-putih" />
-            <Gambar jenis="keluarga" alt="Ilustrasi induk dan anak kambing" className="organik-3 absolute right-[8%] bottom-0 h-[46%] w-[66%] border-[6px] border-putih" />
+            <Gambar jenis="gerbang" foto="jalan-masuk" alt="Ilustrasi gerbang Sukawa di lereng Gunung Sumbing" className="organik-1 absolute top-0 left-0 size-[64%]" />
+            <Gambar jenis="eskrim" foto="es-krim-kerucut" alt="Ilustrasi es krim susu kambing" className="organik-2 absolute top-[16%] right-0 size-[42%] border-[6px] border-putih" />
+            <Gambar jenis="keluarga" foto="induk-dan-anak" alt="Ilustrasi induk dan anak kambing" className="organik-3 absolute right-[8%] bottom-0 h-[46%] w-[66%] border-[6px] border-putih" />
           </div>
           <div className="flex flex-col items-start gap-4">
             <h2>Berawal dari es krim susu kambing</h2>
@@ -55,7 +56,7 @@ export default function Beranda() {
           <ul className="mt-8 grid gap-6 md:grid-cols-3">
             {kegiatan.filter((k) => k.diBeranda).map((k) => (
               <li key={k.judul} className="kartu-angkat relative overflow-hidden rounded-[2rem] bg-putih">
-                <Gambar jenis={k.gambar} alt="" className="aspect-[4/3]" />
+                <Gambar jenis={k.gambar} foto={k.foto} alt="" className="aspect-[4/3]" />
                 <div className="p-5 pb-6"><h3><Link href={k.tautan} className="after:absolute after:inset-0 hover:underline">{k.judul}</Link></h3><p className="mt-2">{k.teks}</p></div>
               </li>
             ))}
@@ -79,7 +80,7 @@ export default function Beranda() {
           <ul className="flex flex-col gap-4">
             {produk.map((p, i) => (
               <li key={p.nama} className="flex items-center gap-4 rounded-[2rem] bg-putih p-3 pr-5 md:gap-6">
-                <Gambar jenis={p.gambar} alt="" className={`${["organik-1", "organik-2", "organik-3"][i % 3]} aspect-square w-28 shrink-0 md:w-36`} />
+                <Gambar jenis={p.gambar} foto={p.foto} alt="" className={`${["organik-1", "organik-2", "organik-3"][i % 3]} aspect-square w-28 shrink-0 md:w-36`} />
                 <div className="min-w-0"><h3>{p.nama}</h3><p className="mt-1">{p.teks}</p><p className="mt-2 font-extrabold">{p.harga ? rupiah(p.harga) : <Contoh>Harga menunggu konfirmasi</Contoh>}</p></div>
               </li>
             ))}
@@ -99,7 +100,7 @@ export default function Beranda() {
         <div className="wadah">
           <h2>Ikuti Sukawa di Instagram</h2>
           <p className="mt-2 mb-7">{kontak.instagram ? <a className="font-bold underline" href={`https://www.instagram.com/${kontak.instagram}`}>@{kontak.instagram}</a> : <Contoh>Nama akun menunggu konfirmasi, gambar di bawah adalah contoh</Contoh>}</p>
-          <ul className="grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-5">{galeri.map((g, i) => <li key={g}><Gambar jenis={g} alt="" className={`${["organik-3", "rounded-[2rem]", "organik-2", "rounded-[2rem]", "organik-1", "organik-3"][i]} aspect-square md:aspect-[4/3]`} /></li>)}</ul>
+          <ul className="grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-5">{galeri.map((g, i) => <li key={g}><Gambar jenis="etawa" foto={g} alt="" sizes="(max-width: 768px) 50vw, 380px" className={`${["organik-3", "rounded-[2rem]", "organik-2", "rounded-[2rem]", "organik-1", "organik-3"][i]} aspect-square md:aspect-[4/3]`} /></li>)}</ul>
         </div>
       </section>
       <Rumput atas="#1e3a8a" isi="#ffffff" />

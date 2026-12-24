@@ -1,0 +1,51 @@
+/**
+ * Gambar di public/images/sukawa. Semuanya ilustrasi AI, bukan foto Sukawa.
+ * Setelah diganti foto asli, hapus "Ilustrasi AI." dari keterangannya dan sesuaikan `semuaIlustrasiAI`.
+ */
+export const semuaIlustrasiAI = true;
+
+export const foto = {
+  "sumbing-etawa": { src: "/images/sukawa/beranda/sumbing-etawa.webp", alt: "Ilustrasi AI. Induk dan anak kambing Etawa di depan perbukitan hijau dan siluet gunung." },
+  "sumbing-etawa-ponsel": { src: "/images/sukawa/beranda/sumbing-etawa-ponsel.webp", alt: "Ilustrasi AI. Induk dan anak kambing Etawa di lereng gunung." },
+  "kambing-etawa": { src: "/images/sukawa/satwa/kambing-etawa.webp", alt: "Ilustrasi AI. Kambing Etawa berkepala hitam mengunyah daun, dengan telinga panjang di kedua sisi wajah." },
+  "induk-perah": { src: "/images/sukawa/satwa/induk-perah.webp", alt: "Ilustrasi AI. Induk perah berbulu putih dan berkepala cokelat berdiri di dekat pagar kayu." },
+  "pejantan": { src: "/images/sukawa/satwa/pejantan.webp", alt: "Ilustrasi AI. Profil pejantan Etawa dengan tanduk melengkung, janggut, dan leher berbulu hitam." },
+  "anak-kambing": { src: "/images/sukawa/satwa/anak-kambing.webp", alt: "Ilustrasi AI. Anak kambing bertelinga panjang dengan corak putih di dahi berdiri di rumput." },
+  "mengenal-etawa": { src: "/images/sukawa/aktivitas/mengenal-etawa.webp", alt: "Ilustrasi AI. Pemandu menunjukkan ciri kambing Etawa kepada rombongan murid di kandang." },
+  "memberi-pakan": { src: "/images/sukawa/aktivitas/memberi-pakan.webp", alt: "Ilustrasi AI. Anak berbaju kuning menyodorkan ranting berdaun kepada kambing di balik pagar kandang." },
+  "pemerahan": { src: "/images/sukawa/aktivitas/pemerahan.webp", alt: "Ilustrasi AI. Petugas memperagakan cara menyaring susu hasil pemerahan ke dalam wadah baja tahan karat." },
+  "induk-dan-anak": { src: "/images/sukawa/satwa/induk-dan-anak.webp", alt: "Ilustrasi AI. Induk kambing mendekatkan moncong ke wajah anaknya di dalam kandang." },
+  "es-krim": { src: "/images/sukawa/produk/es-krim.webp", alt: "Ilustrasi AI. Es krim susu berwarna putih dalam cangkir biru muda dengan wafer." },
+  "susu-bubuk": { src: "/images/sukawa/produk/susu-bubuk.webp", alt: "Ilustrasi AI. Semangkuk susu bubuk dan sendok kayu di atas meja." },
+  "roti-susu": { src: "/images/sukawa/produk/roti-susu.webp", alt: "Ilustrasi AI. Roti susu berkulit keemasan dengan bagian dalam yang lembut." },
+  "es-krim-kerucut": { src: "/images/sukawa/produk/es-krim-kerucut.webp", alt: "Ilustrasi AI. Es krim susu dalam kerucut wafel dengan latar perbukitan hijau." },
+  "jalan-masuk": { src: "/images/sukawa/lokasi/jalan-masuk.webp", alt: "Ilustrasi AI. Jalan masuk dengan gerbang kayu di kaki gunung." },
+  "kandang": { src: "/images/sukawa/lokasi/kandang.webp", alt: "Ilustrasi AI. Deretan kandang kayu dengan palung berisi hijauan segar." },
+  "kebun-hijauan": { src: "/images/sukawa/lokasi/kebun-hijauan.webp", alt: "Ilustrasi AI. Rumput pakan tumbuh di kebun lereng pegunungan." },
+  "kawanan": { src: "/images/sukawa/satwa/kawanan.webp", alt: "Ilustrasi AI. Kawanan kambing Etawa dengan corak kepala berbeda di balik pagar kayu." },
+  "kerja-sama-dengan-sucofindo": { src: "/images/sukawa/berita/kerja-sama-dengan-sucofindo.webp", alt: "Ilustrasi AI. Instruktur menjelaskan peralatan pengolahan susu kepada peserta pelatihan." },
+  "sukawa-edupark-dibuka": { src: "/images/sukawa/berita/sukawa-edupark-dibuka.webp", alt: "Ilustrasi AI. Keluarga menyusuri jalan setapak menuju peternakan di lereng gunung." },
+  "es-krim-sukawa-juara-krenova": { src: "/images/sukawa/berita/es-krim-sukawa-juara-krenova.webp", alt: "Ilustrasi AI. Sendok es krim membentuk satu bulatan es krim susu di dalam wadah." },
+  "kandang-membantu-kebun": { src: "/images/sukawa/berita/kandang-membantu-kebun.webp", alt: "Ilustrasi AI. Petani merawat tanaman kubis di kebun dekat kandang." },
+  "merawat-kambing-dan-kandang": { src: "/images/sukawa/berita/merawat-kambing-dan-kandang.webp", alt: "Ilustrasi AI. Peternak menyikat bulu kambing Etawa di kandang kayu." },
+  "mengenal-pakan-kambing": { src: "/images/sukawa/berita/mengenal-pakan-kambing.webp", alt: "Ilustrasi AI. Aneka hijauan dan rumput potong untuk pakan kambing di atas tampah." },
+  "kotoran-ternak-menjadi-pupuk": { src: "/images/sukawa/berita/kotoran-ternak-menjadi-pupuk.webp", alt: "Ilustrasi AI. Dua tangan bersarung memperlihatkan tekstur kompos di atas kebun." },
+  "menyiapkan-kunjungan-sekolah": { src: "/images/sukawa/berita/menyiapkan-kunjungan-sekolah.webp", alt: "Ilustrasi AI. Guru memberi arahan kepada murid sebelum berkeliling peternakan." },
+  "tugas-menggambar-perjalanan-susu": { src: "/images/sukawa/berita/tugas-menggambar-perjalanan-susu.webp", alt: "Ilustrasi AI. Murid menggambar kambing, susu, dan es krim dengan pensil warna." },
+  "penghargaan": { src: "/images/sukawa/produk/penghargaan.webp", alt: "Ilustrasi AI. Piala keemasan di samping es krim susu." },
+  "mencicipi-es-krim": { src: "/images/sukawa/galeri/mencicipi-es-krim.webp", alt: "Ilustrasi AI. Seorang anak mencicipi es krim dari gelas kertas di teras." },
+  "bermain": { src: "/images/sukawa/galeri/bermain.webp", alt: "Ilustrasi AI. Dua anak kambing bermain di rerumputan." },
+  "mata-etawa": { src: "/images/sukawa/galeri/mata-etawa.webp", alt: "Ilustrasi AI. Detail mata dan bulu wajah kambing Etawa dari dekat." },
+  "mengunyah-rumput": { src: "/images/sukawa/galeri/mengunyah-rumput.webp", alt: "Ilustrasi AI. Kambing muda mengunyah rumput di dekat palung." },
+  "membawa-pakan": { src: "/images/sukawa/galeri/membawa-pakan.webp", alt: "Ilustrasi AI. Peternak membawa seikat rumput segar di bahunya." },
+  "susu-di-teras": { src: "/images/sukawa/galeri/susu-di-teras.webp", alt: "Ilustrasi AI. Botol dan segelas susu di teras berlatar pegunungan." },
+  "pejantan-berjalan": { src: "/images/sukawa/galeri/pejantan-berjalan.webp", alt: "Ilustrasi AI. Pejantan Etawa berjalan menyusuri padang rumput." },
+  "pejantan-di-pagar": { src: "/images/sukawa/galeri/pejantan-di-pagar.webp", alt: "Ilustrasi AI. Pejantan berkepala hitam mengangkat kepala di atas pagar." },
+  "pejantan-meramban": { src: "/images/sukawa/galeri/pejantan-meramban.webp", alt: "Ilustrasi AI. Pejantan Etawa meraih daun pada cabang pohon." },
+  "pejantan-di-lereng": { src: "/images/sukawa/galeri/pejantan-di-lereng.webp", alt: "Ilustrasi AI. Pejantan Etawa berdiri di lereng dengan latar kebun dan gunung." },
+  "induk-di-padang": { src: "/images/sukawa/galeri/induk-di-padang.webp", alt: "Ilustrasi AI. Kawanan kambing betina berjalan di padang rumput pada pagi hari." },
+  "induk-minum": { src: "/images/sukawa/galeri/induk-minum.webp", alt: "Ilustrasi AI. Induk kambing berkepala cokelat minum dari wadah logam." },
+  "anak-beristirahat": { src: "/images/sukawa/galeri/anak-beristirahat.webp", alt: "Ilustrasi AI. Anak kambing tertidur di atas alas jerami." },
+  "keluarga-etawa": { src: "/images/sukawa/galeri/keluarga-etawa.webp", alt: "Ilustrasi AI. Dua anak kambing beristirahat di samping induknya." },
+} as const;
+export type NamaFoto = keyof typeof foto;

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { foto as daftarFoto, type NamaFoto } from "@/data/foto";
 import { Kambing } from "./Kambing";
 
 export type JenisGambar =
@@ -50,12 +51,12 @@ function Isi({ jenis }: { jenis: JenisGambar }) {
   }
 }
 
-/** Ilustrasi pengganti foto. Bila `foto` diisi, foto itu yang tampil. */
+/** Ilustrasi pengganti foto. Bila `foto` diisi, foto itu yang tampil dengan keterangannya sendiri; `alt` kosong berarti hiasan. */
 export function Gambar({ jenis, alt, foto, className = "", sizes = "(max-width: 768px) 100vw, 380px", utama = false }: {
-  jenis: JenisGambar; alt: string; foto?: string; className?: string; sizes?: string; utama?: boolean;
+  jenis: JenisGambar; alt: string; foto?: NamaFoto; className?: string; sizes?: string; utama?: boolean;
 }) {
   if (foto) {
-    return <div className={`relative overflow-hidden ${className}`}><Image src={foto} alt={alt} fill sizes={sizes} preload={utama} className="object-cover" /></div>;
+    return <div className={`${className.includes("absolute") ? "" : "relative "}overflow-hidden ${className}`}><Image src={daftarFoto[foto].src} alt={alt && daftarFoto[foto].alt} fill sizes={sizes} preload={utama} className="object-cover" /></div>;
   }
   const pink = merah.includes(jenis);
   const polos = tanpaBukit.includes(jenis);

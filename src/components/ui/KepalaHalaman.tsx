@@ -1,8 +1,9 @@
 import { Bercak, Bukit } from "@/components/ilustrasi/Hiasan";
+import type { NamaFoto } from "@/data/foto";
 import { Gambar, type JenisGambar } from "@/components/ilustrasi/Gambar";
 
 export function KepalaHalaman({ judul, teks, gambar, alt, foto, slogan, bawah = "#ffffff", children }: {
-  judul: string; teks: string; gambar: JenisGambar; alt: string; foto?: string; slogan?: string; bawah?: string; children?: React.ReactNode;
+  judul: string; teks: string; gambar: JenisGambar; alt: string; foto?: NamaFoto; slogan?: string; bawah?: string; children?: React.ReactNode;
 }) {
   return (
     <>

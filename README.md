@@ -27,7 +27,7 @@ Semua data ada di `src/data`. Nilai `null` tampil sebagai "Menunggu konfirmasi" 
 
 ## Mengganti ilustrasi dengan foto
 
-Simpan foto WebP di `public/images`, lalu isi `foto: "/images/nama-foto.webp"` pada satwa atau artikel.
+Semua gambar saat ini ilustrasi AI. Simpan foto WebP di `public/images/sukawa`, tambahkan nama dan keterangannya di `src/data/foto.ts`, lalu isi `foto: "nama-foto"` pada satwa, artikel, kegiatan, atau produk. Untuk mengganti foto yang sudah ada, timpa saja berkasnya dengan nama yang sama.
 
 ## Halaman admin
 

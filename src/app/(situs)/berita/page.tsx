@@ -8,7 +8,7 @@ export const metadata = buatMeta("Berita Sukawa", "Kabar Sukawa Edupark, cerita 
 export default function Halaman() {
   return (
     <>
-      <KepalaHalaman slogan="Ada kabar apa di lereng?" judul="Berita" teks="Kabar Sukawa, cerita dari kandang dan kebun, serta bacaan sebelum berkunjung." gambar="gerbang" alt="Ilustrasi gerbang Sukawa" />
+      <KepalaHalaman slogan="Ada kabar apa di lereng?" judul="Berita" teks="Kabar Sukawa, cerita dari kandang dan kebun, serta bacaan sebelum berkunjung." gambar="gerbang" foto="jalan-masuk" alt="Ilustrasi gerbang Sukawa" />
       <section className="wadah pt-8 pb-14"><DaftarBerita artikel={artikel} /></section>
     </>
   );

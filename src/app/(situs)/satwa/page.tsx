@@ -7,7 +7,7 @@ export const metadata = buatMeta("Satwa di Sukawa Edupark", "Kenali kambing etaw
 export default function Halaman() {
   return (
     <>
-      <KepalaHalaman slogan="Halo dari kandang!" judul="Kenali satwanya" teks="Amati telinga, bulu, dan gerak kambing. Pilih salah satu untuk membaca cerita dan aturan aman saat bertemu." gambar="etawa" alt="Ilustrasi kambing etawa" />
+      <KepalaHalaman slogan="Halo dari kandang!" judul="Kenali satwanya" teks="Amati telinga, bulu, dan gerak kambing. Pilih salah satu untuk membaca cerita dan aturan aman saat bertemu." gambar="etawa" foto="kawanan" alt="Ilustrasi kambing etawa" />
       <section className="wadah pt-8 pb-14"><DaftarSatwa /></section>
     </>
   );

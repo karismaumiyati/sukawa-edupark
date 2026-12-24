@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { KartuArtikel } from "@/components/berita/KartuArtikel";
+import { foto } from "@/data/foto";
 import { Gambar } from "@/components/ilustrasi/Gambar";
 import { Ikon } from "@/components/ilustrasi/Ikon";
 import { DaftarTanya, JsonLd } from "@/components/ui/DaftarTanya";
@@ -32,7 +33,8 @@ export default async function Halaman({ params }: Props) {
         <p><Link href="/berita" className="tautan py-2">Berita</Link>, {a.kategori}</p>
         <h1 className="mt-3">{a.judul}</h1>
         <p className="mt-3"><time dateTime={a.tanggal}>{tanggalPanjang(a.tanggal)}</time></p>
-        <Gambar jenis={a.gambar} foto={a.foto} alt={`${a.foto ? "Foto" : "Ilustrasi"} untuk artikel ${a.judul}`} utama sizes="700px" className="organik-3 mt-7 aspect-[16/10]" />
+        <Gambar jenis={a.gambar} foto={a.foto} alt={`Ilustrasi untuk artikel ${a.judul}`} utama sizes="700px" className="organik-3 mt-7 aspect-[16/10]" />
+        {a.foto && <p className="mt-2 text-base">Gambar: ilustrasi AI, bukan foto kejadian.</p>}
         <p className="mt-8 text-xl leading-normal font-semibold">{a.pembuka}</p>
         {a.bagian.map((b) => (
           <section key={b.judul} className="mt-9 flex flex-col gap-4">
@@ -56,7 +58,7 @@ export default async function Halaman({ params }: Props) {
         <aside className="organik-3 mt-10 flex flex-col items-start gap-3 bg-pink px-8 py-9 md:px-12"><h2 className="text-[1.875rem]">Lihat langsung di kandang</h2><p>Pilih tanggal dan ajak keluarga atau kelas Anda ke lereng Gunung Sumbing.</p><Link href="/booking" className="tombol tombol-utama">Pesan Tiket</Link></aside>
       </article>
       <section className="wadah pt-16 pb-14"><h2 className="mb-6">Artikel terkait</h2><ul className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">{terkait.map((x) => <li key={x.slug}><KartuArtikel a={x} /></li>)}</ul></section>
-      <JsonLd data={{ "@context": "https://schema.org", "@type": "Article", headline: a.judul, description: a.cuplikan, datePublished: a.tanggal, inLanguage: "id-ID", mainEntityOfPage: url, image: a.foto ? `${urlSitus}${a.foto}` : `${urlSitus}/opengraph-image`, author: { "@type": "Organization", name: "Sukawa Edupark", url: urlSitus }, publisher: { "@type": "Organization", name: "Sukawa Edupark" } }} />
+      <JsonLd data={{ "@context": "https://schema.org", "@type": "Article", headline: a.judul, description: a.cuplikan, datePublished: a.tanggal, inLanguage: "id-ID", mainEntityOfPage: url, image: a.foto ? `${urlSitus}${foto[a.foto].src}` : `${urlSitus}/opengraph-image`, author: { "@type": "Organization", name: "Sukawa Edupark", url: urlSitus }, publisher: { "@type": "Organization", name: "Sukawa Edupark" } }} />
     </>
   );
 }
