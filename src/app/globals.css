@@ -53,6 +53,19 @@
   &[aria-invalid="true"] { border-color: var(--color-galat); }
 }
 
+/* Kambing di tombol tiket: bergoyang pelan, lalu tersenyum sebentar. Kursor di atasnya membuatnya tersenyum terus. */
+.kt-kepala { transform-origin: 160px 270px; animation: kt-goyang 2.8s ease-in-out infinite alternate; }
+.kt-telinga-kiri { transform-origin: 74px 125px; animation: kt-telinga 7s ease-in-out infinite; }
+.kt-telinga-kanan { transform-origin: 250px 120px; animation: kt-telinga 7s ease-in-out infinite reverse; }
+.kt-senang { opacity: 0; animation: kt-senyum 7s step-end infinite; }
+.kt-normal { animation: kt-biasa 7s step-end infinite; }
+.kt:is(:hover, :focus-visible) { & .kt-senang { opacity: 1; animation: none; } & .kt-normal { opacity: 0; animation: none; } & .kt-kepala { animation: kt-lompat .5s ease-out 2; } }
+@keyframes kt-goyang { from { transform: rotate(-3deg); } to { transform: rotate(3deg); } }
+@keyframes kt-telinga { 0%, 66%, 100% { transform: rotate(0); } 71%, 81% { transform: rotate(7deg); } 76%, 86% { transform: rotate(-5deg); } }
+@keyframes kt-senyum { 0%, 100% { opacity: 0; } 68% { opacity: 1; } 90% { opacity: 0; } }
+@keyframes kt-biasa { 0%, 100% { opacity: 1; } 68% { opacity: 0; } 90% { opacity: 1; } }
+@keyframes kt-lompat { 0%, 100% { transform: translateY(0); } 45% { transform: translateY(-16px) rotate(-4deg); } }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
